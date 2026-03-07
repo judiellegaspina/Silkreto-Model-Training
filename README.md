@@ -4,27 +4,19 @@ Hello, Good Day! 👋
 
 This repository contains the documentation for the **Silkreto Model Training**, including the training procedures, generated results, and other related materials used throughout the experimentation process.
 
-The purpose of this repository is to keep a clear record of the **model training workflow**, dataset usage, and experimental outputs for reference and future improvements.
+The purpose of this repository is to keep a clear record of the model training workflow, dataset usage, and experimental outputs for reference and future improvements.
 
 ---
 
 ## 📌 Important Note
 
-During the course of the research, a revision was made to the dataset labeling.
-
-Originally, the label **"Diseased (D)"** was used. However, it was later updated to **"Unhealthy (UH)"** to better represent the classification used in the study.
-
-Because of this change, some of the generated results found in this repository may still contain the **initial label format (`D`)**, since those results were produced **before the label revision was implemented**.
+During the course of the research, a revision was made to the dataset labeling. Originally, the label **"Diseased (`D`)"** was used. However, it was later updated to **"Unhealthy (`UH`)"** to better represent the classification used in the study. Because of this change, some of the generated results found in this repository may still contain the initial label format **(`D`)**, since those results were produced before the label revision was implemented.
 
 ---
 
 ## ⚠️ Retraining Notice
 
-Due to **time constraints**, the researchers were **unable to conduct retraining** of the model using the updated label (**UH**).
-
-As a result, some outputs and recorded experiments still correspond to the **initial training configuration**.
-
-Future updates may include retraining the model using the revised labeling scheme for improved consistency.
+Due to time constraints, the researchers were unable to conduct retraining of the model using the updated label **(`UH`)**. As a result, some outputs and recorded experiments still correspond to the initial training configuration. Future updates may include retraining the model using the revised labeling scheme for improved consistency.
 
 ---
 

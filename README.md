@@ -8,6 +8,18 @@ The purpose of this repository is to keep a clear record of the model training w
 
 ---
 
+## Python Environment Setup
+
+Install the notebook dependencies once from the repository root:
+
+```bash
+python -m pip install -r requirements.txt
+```
+
+The requirements file includes PyTorch, Ultralytics, Matplotlib, and pandas. It also configures the PyTorch CUDA 13.0 package index used by the training notebooks. In Jupyter, select the Python environment where these packages were installed. Imports remain in each notebook so it is clear which libraries that notebook uses.
+
+---
+
 ## 📌 Important Note
 
 During the course of the research, a revision was made to the dataset labeling. Originally, the label **"Diseased (`D`)"** was used. However, it was later updated to **"Unhealthy (`UH`)"** to better represent the classification used in the study. Because of this change, some of the generated results found in this repository may still contain the initial label format **(`D`)**, since those results were produced before the label revision was implemented.

@@ -2,9 +2,9 @@
 
 Hello, Good Day! 👋  
 
-This repository contains the documentation for the **Silkreto Model Training**, including the training procedures, generated results, and other related materials used throughout the experimentation process.
+This repository documents the **Silkreto Model Training** workflow. The notebooks preserve the outline and settings used for the original experiments and can serve as a reference for training and evaluating the models.
 
-The purpose of this repository is to keep a clear record of the model training workflow, dataset usage, and experimental outputs for reference and future improvements.
+This is a documentation repository; it is not a public release of the research dataset or a complete archive of experiment outputs.
 
 ---
 
@@ -20,15 +20,15 @@ The requirements file includes PyTorch, Ultralytics, Matplotlib, and pandas. It 
 
 ---
 
-## 📌 Important Note
+## 📓 Notebooks and Experiment Artifacts
 
-During the course of the research, a revision was made to the dataset labeling. Originally, the label **"Diseased (`D`)"** was used. However, it was later updated to **"Unhealthy (`UH`)"** to better represent the classification used in the study. Because of this change, some of the generated results found in this repository may still contain the initial label format **(`D`)**, since those results were produced before the label revision was implemented.
+The notebooks document the main stages of the workflow, including raw and augmented training, evaluation, prediction, loss review, and TensorFlow Lite export. They record the approach and experiment settings; they do not mean that the generated run folders, evaluation outputs, plots, or predictions are included in this repository. Some evaluation and analysis notebooks depend on weights or CSV files produced by earlier training runs.
 
----
+To run the notebooks and train or evaluate the models, you will need the dataset and any referenced experiment files. The dataset is intentionally not published here.
 
-## ⚠️ Retraining Notice
+## 🏷️ Labeling Note
 
-Due to time constraints, the researchers were unable to conduct retraining of the model using the updated label **(`UH`)**. As a result, some outputs and recorded experiments still correspond to the initial training configuration. Future updates may include retraining the model using the revised labeling scheme for improved consistency.
+The label originally called **"Diseased (`D`)"** was later revised to **"Unhealthy (`UH`)"**. The notebooks document the original project workflow, so experiment references may reflect the earlier labeling and training configuration.
 
 ---
 
@@ -36,20 +36,18 @@ Due to time constraints, the researchers were unable to conduct retraining of th
 
 This repository includes:
 
-- 📊 Training results and experiments  
-- 🧪 Augmentation testing results  
-- 🧠 Raw training notebooks  
-- 🎨 Color prediction outputs  
-- 🐛 Silkworm Raw and Augmented Dataset *(available upon request)*  
+- 📓 Notebooks documenting training, evaluation, prediction, and export workflows
+- ⚙️ Shared Python dependency list
+- 🧠 Model weight files present in the repository
+
+Generated experiment results and the dataset are not included.
 
 ---
 
-## 📬 Dataset Access & Concerns
+## 📬 Requesting Dataset Access
 
-The **Silkworm Raw and Augmented Dataset** used in this project is **not publicly included in this repository**.
+The **Silkworm Raw and Augmented Dataset** is intentionally kept private and is not included in this repository. If you would like to run the documented experiments, please request access from the researcher first. Access is for research or academic purposes and is subject to the researcher's approval.
 
-If you have concerns, questions, or would like to request access to the dataset for **research or academic purposes**, you may contact the researcher via email.
+When requesting access, include a short description of your research or academic purpose:
 
 📧 **Email:** jlegaspina8683@student.dmmmsu.edu.ph
-
-Please include a brief description of your request and intended use of the dataset when sending an email.

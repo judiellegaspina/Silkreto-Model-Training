@@ -1,4 +1,4 @@
-# Silkreto Model Training
+# 🧵 Silkreto Model Training
 
 <div align="center">
 
@@ -12,7 +12,7 @@
 
 </div>
 
-## Overview
+## 🔎 Overview
 
 This repository documents the notebook workflow and experiment settings used for the Silkreto model-training project. It is intended as a research reference—not as a public release of the dataset or a complete archive of experiment results.
 
@@ -20,32 +20,32 @@ The notebooks outline the experiments performed with raw and augmented silkworm 
 
 ---
 
-## Experiment Workflow
+## 🧪 Experiment Workflow
 
 | Stage | Notebook | Purpose |
 |---|---|---|
-| 01 | [Raw-Training.ipynb](Raw-Training.ipynb) | Compare baseline training experiments on the raw dataset |
-| 02 | [Augmentation Training Results.ipynb](Augmentation%20Training%20Results.ipynb) | Train models using different augmentation variants |
-| 03 | [Augmentation Testing Results.ipynb](Augmentation%20Testing%20Results.ipynb) | Evaluate trained augmentation models on their test splits |
-| 04 | [Predict Results.ipynb](Predict%20Results.ipynb) | Generate predictions using different confidence thresholds |
-| 05 | [Train-Val Loss Raw Results.ipynb](Train-Val%20Loss%20Raw%20Results.ipynb) | Review training and validation losses from run CSV files |
-| 06 | [TfLite Conversion.ipynb](TfLite%20Conversion.ipynb) | Export a selected model checkpoint to TensorFlow Lite |
+| 01 · 🧪 | [Raw-Training.ipynb](Raw-Training.ipynb) | Compare baseline training experiments on the raw dataset |
+| 02 · 🧬 | [Augmentation Training Results.ipynb](Augmentation%20Training%20Results.ipynb) | Train models using different augmentation variants |
+| 03 · 📊 | [Augmentation Testing Results.ipynb](Augmentation%20Testing%20Results.ipynb) | Evaluate trained augmentation models on their test splits |
+| 04 · 🎯 | [Predict Results.ipynb](Predict%20Results.ipynb) | Generate predictions using different confidence thresholds |
+| 05 · 📈 | [Train-Val Loss Raw Results.ipynb](Train-Val%20Loss%20Raw%20Results.ipynb) | Review training and validation losses from run CSV files |
+| 06 · 📦 | [TfLite Conversion.ipynb](TfLite%20Conversion.ipynb) | Export a selected model checkpoint to TensorFlow Lite |
 
 The repository also includes [`requirements.txt`](requirements.txt) and the model weight files `yolo11s.pt` and `yolo26n.pt`.
 
 ---
 
-## Dataset Access & Privacy
+## 🔒 Dataset Access & Privacy
 
 The **Silkworm Raw and Augmented Dataset** is intentionally kept private and is not included in this repository. If you would like to run the documented experiments, please request access from the researcher for research or academic use.
 
 Include a short description of your project and intended use when requesting access. Dataset access is subject to the researcher's approval.
 
-**Contact:** [jlegaspina8683@student.dmmmsu.edu.ph](mailto:jlegaspina8683@student.dmmmsu.edu.ph)
+**Contact:** 📧 [legaspinajudiel10@gmail.com](mailto:legaspinajudiel10@gmail.com)
 
 ---
 
-## Reproducibility
+## ♻️ Reproducibility
 
 Request dataset access before running the notebooks. Then install the dependencies from the repository root:
 
@@ -61,13 +61,13 @@ Run the relevant training notebook before evaluation or analysis. Some notebooks
 
 ---
 
-## Results & Artifacts
+## 📁 Results & Artifacts
 
 This repository preserves the experiment outline and settings, but does **not** currently include generated training-run folders, evaluation reports, plots, prediction outputs, or loss CSV files. The notebooks that read these artifacts need the corresponding files generated locally.
 
 ---
 
-## Research Notes
+## 🏷️ Research Notes
 
 - The original label **Diseased (`D`)** was later revised to **Unhealthy (`UH`)**. The notebooks reflect the historical workflow and may use the earlier label or configuration.
 - The notebook outlines should not be taken as evidence that every experiment was rerun with the revised label.
@@ -75,6 +75,6 @@ This repository preserves the experiment outline and settings, but does **not** 
 
 ---
 
-## Tools
+## 🛠️ Tools
 
 Python · PyTorch · torchvision · Ultralytics YOLO · pandas · Matplotlib · Jupyter

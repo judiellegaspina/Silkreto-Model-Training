@@ -1,28 +1,28 @@
-<h1 align="center">Silkreto Model Training</h1>
+<h1 align="center">🧵 Silkreto Model Training</h1>
 <p align="center"><strong>A documented notebook workflow for silkworm health classification</strong><br>Research workflow · Private dataset · Experiment documentation</p>
 
 ---
 
-## About
+## 🧭 About
 
 This repository documents the notebooks and experiment settings used in the Silkreto model-training project. It is intended as a record of the workflow—not as a public release of the dataset or a complete archive of experiment results.
 
 The notebooks outline the training and analysis process. Generated training runs, evaluation reports, plots, and prediction outputs are not included, and some notebooks rely on files created by earlier experiments.
 
-## Notebook guide
+## 📚 Notebook guide
 
 | Notebook | What it documents |
 | --- | --- |
-| [Raw-Training](Raw-Training.ipynb) | Baseline training experiments on the raw dataset |
-| [Augmentation Training Results](Augmentation%20Training%20Results.ipynb) | Training experiments across augmentation variants |
-| [Augmentation Testing Results](Augmentation%20Testing%20Results.ipynb) | Evaluation of trained augmentation models |
-| [Predict Results](Predict%20Results.ipynb) | Predictions at different confidence thresholds |
-| [Train-Val Loss Raw Results](Train-Val%20Loss%20Raw%20Results.ipynb) | Training and validation loss analysis from run CSVs |
-| [TfLite Conversion](TfLite%20Conversion.ipynb) | TensorFlow Lite export workflow |
+| [🧪 Raw-Training](Raw-Training.ipynb) | Baseline training experiments on the raw dataset |
+| [🧬 Augmentation Training Results](Augmentation%20Training%20Results.ipynb) | Training experiments across augmentation variants |
+| [📊 Augmentation Testing Results](Augmentation%20Testing%20Results.ipynb) | Evaluation of trained augmentation models |
+| [🎯 Predict Results](Predict%20Results.ipynb) | Predictions at different confidence thresholds |
+| [📈 Train-Val Loss Raw Results](Train-Val%20Loss%20Raw%20Results.ipynb) | Training and validation loss analysis from run CSVs |
+| [📦 TfLite Conversion](TfLite%20Conversion.ipynb) | TensorFlow Lite export workflow |
 
 The repository also contains shared dependencies in [`requirements.txt`](requirements.txt) and model weight files `yolo11s.pt` and `yolo26n.pt`.
 
-## Getting started
+## 🚀 Getting started
 
 1. **Request dataset access** from the researcher before attempting to run the experiments.
 2. **Install the dependencies** from the repository root:
@@ -37,12 +37,12 @@ The repository also contains shared dependencies in [`requirements.txt`](require
 
 The training notebooks are configured to use a GPU (`device=0`). The requirements file points PyTorch to its CUDA 13.0 package index; make sure your Python environment and GPU setup are compatible.
 
-## Dataset access
+## 🔒 Dataset access
 
 The Silkworm Raw and Augmented Dataset is intentionally kept private and is not stored in this repository. To request access for research or academic use, email the researcher with a short description of your project and intended use. Access is subject to the researcher's approval.
 
 **Contact:** [jlegaspina8683@student.dmmmsu.edu.ph](mailto:jlegaspina8683@student.dmmmsu.edu.ph)
 
-## Research context
+## 🏷️ Research context
 
 The original label **Diseased (`D`)** was later revised to **Unhealthy (`UH`)**. The notebooks document the historical workflow and may reflect the earlier label or experiment configuration; they should not be taken as evidence that every experiment was rerun with the revised label.
